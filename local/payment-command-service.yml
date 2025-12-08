@@ -1,0 +1,16 @@
+server:
+  port: 8084
+
+spring:
+  application:
+    name: payment-command-service
+
+  datasource:
+    url: jdbc:sqlserver://localhost:1433;databaseName=bpe_payment_db;encrypt=true;trustServerCertificate=true
+    username: sa
+    password: ${DB_PASSWORD}
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka

@@ -1,0 +1,25 @@
+spring:
+  jackson:
+    time-zone: Asia/Kolkata
+
+  jpa:
+    show-sql: false
+    open-in-view: false
+
+eureka:
+  client:
+    register-with-eureka: true
+    fetch-registry: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: always
+
+logging:
+  level:
+    root: INFO

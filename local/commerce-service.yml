@@ -1,0 +1,16 @@
+server:
+  port: 8083
+
+spring:
+  application:
+    name: commerce-service
+
+  datasource:
+    url: jdbc:sqlserver://localhost:1433;databaseName=bpe_commerce_db;encrypt=true;trustServerCertificate=true
+    username: sa
+    password: ${DB_PASSWORD}
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka
